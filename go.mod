@@ -4,7 +4,7 @@ go 1.26.1
 
 require (
 	github.com/ikawaha/kagome-dict/uni v1.2.7
-	github.com/mattn/go-haiku v0.0.47
+	github.com/mattn/go-haiku v0.0.48
 )
 
 require (
